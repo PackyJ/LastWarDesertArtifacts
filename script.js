@@ -103,8 +103,8 @@ function showTooltip(event, coord) {
     const x = event.clientX - rect.left;
     const y = event.clientY - rect.top;
 
-    tooltip.style.left = `${rect.left + x + 5}px`;
-    tooltip.style.top = `${rect.top + y + 5}px`;
+    tooltip.style.left = `${rect.left + x + 1}px`;
+    tooltip.style.top = `${rect.top + y + 1}px`;
     tooltip.style.display = "block";
     tooltip.textContent = `X: ${coord.x}, Y: ${coord.y}`;
 }
