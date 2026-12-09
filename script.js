@@ -2,7 +2,7 @@ const canvas = document.getElementById("canvas");
 const ctx = canvas.getContext("2d");
 
 let coordinatesSet = [
-    { data: [], color: "#FF5733", file: "Coordinates3.txt" },
+    { data: [], color: "#FF5733", file: "Coordinates1.txt" },
     { data: [], color: "#33FF57", file: "Coordinates4.txt" },
     { data: [], color: "#3357FF", file: "Coordinates5.txt" },
     { data: [], color: "#FF33A1", file: "Coordinates6.txt" }
